@@ -30,7 +30,7 @@ under the License.
   </parent>
 
   <properties>
-    <syncope.version>4.0.3</syncope.version>
+    <syncope.version>4.0.4</syncope.version>
     
     <ianal.phase>none</ianal.phase>
     <rat.skip>true</rat.skip>
